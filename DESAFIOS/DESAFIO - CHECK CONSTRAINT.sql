@@ -4,7 +4,7 @@
 */
 
 CREATE TABLE NomesIniciadosA(
-	IDregistro INT IDENTITY(1,1) NOT NULL,
+	IDregistro INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
 	Nome VARCHAR(40) CHECK(Nome LIKE 'A%') NOT NULL,
 	DataNascimento DATE NOT NULL
 );
@@ -29,7 +29,7 @@ já que o nome não inicia com a letra A.
 ---------------------------------------------------------------------------------------------------------------------------
 
 CREATE TABLE Aposentados(
-	ID INT IDENTITY(1,1) NOT NULL,
+	ID INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
 	Nome VARCHAR(40) NOT NULL,
 	Sexo VARCHAR(9) NOT NULL,
 	Idade INT NOT NULL,
